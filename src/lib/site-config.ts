@@ -1,0 +1,143 @@
+export const siteConfig = {
+  name: "Mohan Sai Teja Chebrolu",
+  tagline: "ML, data, and full-stack—turning ideas into shipped solutions.",
+  email: "mohansaitejach@gmail.com",
+  phone: "(562) 939-2296",
+  linkedIn: "https://linkedin.com/in/mohan-sai-teja",
+  github: "https://github.com/mohansaiteja",
+  resumeUrl: "/resume.pdf",
+  navLinks: [
+    { href: "/", label: "Home" },
+    { href: "/about", label: "About" },
+    { href: "/skills", label: "Skills" },
+    { href: "/projects", label: "Projects" },
+    { href: "/experience", label: "Experience" },
+    { href: "/resume", label: "Resume" },
+    { href: "/contact", label: "Contact" },
+    { href: "/testimonials", label: "Testimonials" },
+    { href: "/research", label: "Research" },
+    { href: "/certifications", label: "Certifications" },
+  ],
+  skills: {
+    coreComputerScience: ["Data Structures", "Algorithms", "OOPs", "Database"],
+    programming: ["Python", "SQL", "C++", "HTML", "CSS", "JSON", "GraphQL", "XML", "C#"],
+    frameworks: ["React", "Node.js", "Spring Boot", "PyTorch", "AWS CDK", "Bootstrap", "NumPy", "Pandas", "Scikit-learn", "Matplotlib"],
+    database: ["MySQL", "MongoDB", "PostgreSQL", "SQL Server", "NoSQL", "Hadoop", "AWS"],
+    tools: ["Git", "GitHub", "Selenium", "Power BI", "PyCharm", "Swagger", "Visual Studio", "IntelliJ", "Linux", "REST API", "Kubernetes", "Dynatrace"],
+  },
+  projects: [
+    {
+      id: "speech-emotion",
+      title: "Speech Emotion Recognition System",
+      role: "Research project, CSU Long Beach (2025–2026)",
+      description: "End-to-end pipeline from raw audio to emotion labels using MFCCs and deep learning (CNN/LSTM).",
+      impact: [
+        "Built an end-to-end emotion recognition system for speech data using deep learning pipelines",
+        "Processed and normalized 1,000+ audio samples using MFCC feature extraction",
+        "Implemented CNN and LSTM architectures for temporal and spectral learning",
+        "Improved classification performance through model comparison and tuning",
+        "Achieved ~X% accuracy with measurable gains in F1-score over baseline models",
+        "Evaluated models using confusion matrices, precision, recall, and F1 metrics",
+      ],
+      tech: ["Python", "PyTorch", "MFCCs", "CNN/LSTM", "Audio preprocessing"],
+      href: "/research",
+    },
+    {
+      id: "fraud-detection",
+      title: "Real-Time Credit Card Fraud Detection",
+      description: "Real-time ML fraud detection system processing 100K+ transactions with highly imbalanced data, optimized for precision–recall and sub-200 ms inference.",
+      impact: [
+        "Designed and implemented a real-time ML fraud detection system processing 100K+ credit card transactions with highly imbalanced data",
+        "Engineered behavioral and time-based features (transaction velocity, spending patterns, merchant risk) to improve fraud signal detection",
+        "Trained and compared Logistic Regression, Random Forest, and XGBoost models, optimizing for precision–recall tradeoffs",
+        "Achieved ~97–99% accuracy with 90%+ fraud recall, significantly reducing missed fraudulent transactions",
+        "Reduced false positives by 30–40% versus baseline models, improving customer experience and trust",
+        "Delivered sub-200 ms inference latency via a REST API, enabling real-time transaction authorization decisions",
+      ],
+      tech: ["Python", "scikit-learn", "XGBoost", "imbalanced-learn", "REST API"],
+    },
+    {
+      id: "retail-sales",
+      title: "Retail Sales Performance Analysis",
+      description: "Multi-region sales analysis to uncover trends in revenue, customer behavior, and product performance.",
+      impact: [
+        "Cleaned and transformed raw sales data with SQL and Python for business-ready insights",
+        "Built interactive dashboards tracking revenue growth, seasonal demand, and profit by category",
+        "Delivered recommendations for inventory, marketing, and demand forecasting",
+      ],
+      tech: ["SQL", "Python", "Power BI", "Plotly"],
+    },
+    {
+      id: "analytics-dashboard",
+      title: "Data Analytics & Insights Dashboard",
+      description: "Web-based analytics platform for exploring data, uncovering patterns, and visualizing KPIs.",
+      impact: [
+        "Developed end-to-end analysis with Python (Pandas, NumPy) for cleaning and transforming CSV/SQL data",
+        "Designed dynamic visualizations (Matplotlib, Seaborn, Plotly) for trends, correlations, and anomalies",
+        "Implemented filtering, aggregation, and drill-down (date, category, region) for flexible EDA",
+        "Automated recurring reports and summary stats to cut manual effort and speed up decisions",
+      ],
+      tech: ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Plotly"],
+    },
+  ],
+  experience: [
+    {
+      date: "Feb 2025 – Apr 2026",
+      role: "Student Researcher (Machine Learning)",
+      org: "California State University, Long Beach",
+      location: "Long Beach, USA",
+      bullets: [
+        "Designed end-to-end pipeline: audio preprocessing (noise reduction, silence trimming, segmentation), MFCC extraction, model training, and evaluation",
+        "Trained and evaluated CNN/LSTM-style models on emotion datasets; compared performance with accuracy, F1-score, and confusion matrices",
+        "Visualized and documented results to interpret model behavior and communicate findings",
+      ],
+    },
+  ],
+  education: [
+    {
+      date: "Jan 2025 – Dec 2026",
+      degree: "Master's in Computer Science",
+      org: "California State University, Long Beach",
+      location: "Long Beach, USA",
+      coursework: "Database Management Systems, Advanced Analysis of Algorithms, Operating Systems, Data Visualization",
+    },
+    {
+      date: "Jun 2020 – May 2024",
+      degree: "Bachelor of Science in Computer Science and Engineering",
+      org: "K L University",
+      location: "Vijayawada, India",
+      coursework: "Data Structures, Object-Oriented Analysis, Cloud Computing, Software Development, Code optimization and debugging",
+    },
+  ],
+  certifications: [
+    {
+      title: "Microsoft Certified: Azure Fundamentals",
+      description: "Validated foundational knowledge of cloud concepts, Azure services, pricing, and support.",
+    },
+    {
+      title: "AWS Certified Cloud Practitioner",
+      description: "Demonstrated understanding of the AWS Cloud, global infrastructure, and core security and compliance concepts.",
+    },
+    {
+      title: "AWS Certified Developer – Associate",
+      description: "Certified in developing, deploying, and debugging cloud-based applications using AWS services and best practices.",
+    },
+  ],
+  testimonials: [
+    {
+      quote: "Mohan brings a strong mix of rigor and practicality to his research and projects. His work on the Speech Emotion Recognition pipeline showed clear ownership from design to documentation.",
+      author: "Academic advisor / research lead",
+      role: "CSU Long Beach",
+    },
+    {
+      quote: "Collaborating with Mohan on data and ML tasks was smooth. He's thorough with implementation and clear in explaining trade-offs.",
+      author: "Peer / project teammate",
+      role: "",
+    },
+    {
+      quote: "Mohan consistently delivered well-structured code and thoughtful analysis in course projects, from data pipelines to dashboards.",
+      author: "Professor / course instructor",
+      role: "",
+    },
+  ],
+};
